@@ -1,0 +1,2270 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GIVA Clone | Sakshi Shukla</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Slick Slider -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.min.css">
+    <!--BOOTSTAP-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="announcement-bar">
+        <span class="message active">0% Making Charges on Gold Jewellery!</span>
+        <span class="message">Pan India Free Shipping!</span>
+        <span class="message">Get Free Gift on Men's Jewellery Above ₹3499</span>
+        <span class="message">Use Code DAD_GIFT Today</span>
+    </div>
+    <div class="sticky-header-wrapper"
+        style="position: sticky; top: 0px; z-index: 1000; width: 100%; background-color: rgb(255, 255, 255);">
+        <header class="giva-header">
+
+            <!-- Logo -->
+            <div class="logo">
+                <img src="assets/image/logo/giva logo.png" alt="GIVA">
+            </div>
+
+            <!-- Delivery Button -->
+            <div class="delivery-btn" onclick="togglePincode()">
+                📍 Where to Deliver?<br>
+                <small>Update Delivery Pincode</small>
+            </div>
+
+            <!-- Pincode Box -->
+            <div class="pincode-box" id="pincodeBox">
+                <span class="close-btn" onclick="closePincode()">×</span>
+                <label><b>Enter Pincode</b></label><br>
+                <input type="text" placeholder="Enter Delivery Pincode">
+            </div>
+
+            <!-- Search -->
+            <div class="search-bar">
+                <input type="text" placeholder="Search Jewellery">
+                <button>
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            </div>
+
+            <!-- Icons -->
+            <div class="right-icons">
+                <a href="#" onclick="window.location.href='store-locator.html'">
+                    <i class="fa-solid fa-store"></i> STORES
+                </a>
+                <a href="#" onclick="window.location.href='login.html'">
+                    <i class="fa-solid fa-user"></i> ACCOUNT
+                </a>
+                <a href="#" onclick="window.location.href='wishlist.html'">
+                    <i class="fa-solid fa-heart"></i> WISHLIST
+                </a>
+                <a href="#" onclick="window.location.href='cart.html'">
+                    <i class="fa-solid fa-cart-shopping"></i> CART
+                </a>
+            </div>
+
+        </header>
+
+        <!-- Navigation Menu -->
+
+        <nav class="menu">
+            <ul>
+
+                <!-- Shop by Category -->
+                <li class="dropdown">
+                    <a href="#">Shop by Category ▼</a>
+
+                    <div class="mega-menu">
+
+                        <div class="left-menu">
+                            <ul>
+                                <li class="category active" data-target="rings">Rings</li>
+                                <li class="category" data-target="necklaces">Necklaces & Pendants</li>
+                                <li class="category" data-target="bracelets">Bracelets</li>
+                                <li class="category" data-target="earrings">Earrings</li>
+                                <li class="category" data-target="anklets">Anklets</li>
+                                <li class="category" data-target="others">Other Categories</li>
+                            </ul>
+                        </div>
+
+                        <div class="right-content">
+
+                            <div class="tab-content active" id="rings">
+                                <div class="column">
+                                    <h4>Shop by Price</h4>
+                                    <a href="#">Under ₹1500</a>
+                                    <a href="#">₹1500 - ₹3000</a>
+                                    <a href="#">₹3000 - ₹5000</a>
+                                    <a href="#">Above ₹5000</a>
+                                </div>
+
+                                <div class="column">
+                                    <h4>Shop by Metal</h4>
+                                    <a href="#">925 Silver Rings</a>
+                                    <a href="#">Gold Rings</a>
+                                    <a href="#">Rose Gold Rings</a>
+                                </div>
+
+                                <div class="column">
+                                    <h4>Shop by Colour</h4>
+                                    <a href="#">Silver</a>
+                                    <a href="#">Gold</a>
+                                    <a href="#">Rose Gold</a>
+                                </div>
+                            </div>
+
+                            <div class="tab-content" id="necklaces">
+                                <div class="column">
+                                    <h4>Necklaces</h4>
+                                    <a href="#">Chains</a>
+                                    <a href="#">Pendants</a>
+                                    <a href="#">Layered Necklaces</a>
+                                    <a href="#">Name Necklaces</a>
+                                </div>
+                            </div>
+
+                            <div class="tab-content" id="bracelets">
+                                <div class="column">
+                                    <h4>Bracelets</h4>
+                                    <a href="#">Charm Bracelets</a>
+                                    <a href="#">Tennis Bracelets</a>
+                                    <a href="#">Cuffs</a>
+                                    <a href="#">Evil Eye Bracelets</a>
+                                </div>
+                            </div>
+
+                            <div class="tab-content" id="earrings">
+                                <div class="column">
+                                    <h4>Earrings</h4>
+                                    <a href="#">Stud Earrings</a>
+                                    <a href="#">Hoops</a>
+                                    <a href="#">Drop Earrings</a>
+                                    <a href="#">Jhumkas</a>
+                                </div>
+                            </div>
+
+                            <div class="tab-content" id="anklets">
+                                <div class="column">
+                                    <h4>Anklets</h4>
+                                    <a href="#">Silver Anklets</a>
+                                    <a href="#">Charm Anklets</a>
+                                    <a href="#">Adjustable Anklets</a>
+                                </div>
+                            </div>
+
+                            <div class="tab-content" id="others">
+                                <div class="column">
+                                    <h4>Other Categories</h4>
+                                    <a href="#">Mangalsutra</a>
+                                    <a href="#">Nose Pins</a>
+                                    <a href="#">Brooches</a>
+                                    <a href="#">Toe Rings</a>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </li>
+
+                <!-- Gold with Lab Diamonds -->
+                <li>
+                    <a href="#">Gold with Lab Diamonds</a>
+                </li>
+
+                <!-- Gift Card -->
+                <li>
+                    <a href="#">GIVA Gift Card</a>
+                </li>
+
+                <!-- Gift Store -->
+                <li class="dropdown">
+                    <a href="#">Gift Store ▼</a>
+
+                    <ul class="submenu">
+                        <li><a href="#">Shop by Occasion</a></li>
+                        <li><a href="#">Shop by Theme</a></li>
+                        <li><a href="#">Shop by Recipient</a></li>
+                        <li><a href="#">Shop by Price</a></li>
+                    </ul>
+                </li>
+
+                <!-- Exclusive Collections -->
+                <li class="dropdown">
+                    <a href="#">Exclusive Collections ▼</a>
+
+                    <ul class="submenu">
+                        <li><a href="#">Glow In Motion</a></li>
+                        <li><a href="#">Shakti Collection</a></li>
+                        <li><a href="#">Gemstone Collection</a></li>
+                        <li><a href="#">Piercing Collection</a></li>
+                        <li><a href="#">Diva Collection</a></li>
+                        <li><a href="#">Cherry Pop Collection</a></li>
+                        <li><a href="#">Sky High Collection</a></li>
+                        <li><a href="#">Stackable Collection</a></li>
+                        <li><a href="#">Just Arrived</a></li>
+                    </ul>
+                </li>
+
+                <!-- More at GIVA -->
+                <li class="dropdown">
+                    <a href="#">More at GIVA ▼</a>
+
+                    <ul class="submenu">
+                        <li><a href="#">Media Mentions</a></li>
+                        <li><a href="#">Corporate Gifting</a></li>
+                        <li><a href="#">Jewellery Care</a></li>
+                        <li><a href="#">GIVA Blogs</a></li>
+                        <li><a href="#">Support & FAQs</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </li>
+
+            </ul>
+        </nav>
+</div>
+        <!-- Jewellery Toggle -->
+        <div class="jewellery-toggle">
+
+            <button class="toggle-btn active" onclick="location.href='index.html'">
+                Silver Jewellery
+            </button>
+
+            <button class="toggle-btn" onclick="location.href='gold-jewellery.html'">
+                Gold Jewellery
+            </button>
+
+        </div>
+   
+    <!--hero banner-->
+    <div class="slider">
+        <img class="slide active" src="assets/image/banner/banner2.webp">
+        <img class="slide" src="assets/image/banner/Kriti_s_.webp">
+        <img class="slide" src="assets/image/banner/Hero_.webp">
+        <img class="slide" src="assets/image/banner/Father_s_Day.webp">
+        <img class="slide" src="assets/image/banner/Fresh_Drop_Hero_Web_2.webp">
+    </div>
+    <!--Giva go-->
+    <div class="category-slider">
+
+        <!-- Get it Today -->
+        <div class="category-item">
+
+            <img src="assets/image/logo/sdd_delivery.webp" alt="Get it Today">
+            <span>Get it Today</span>
+
+        </div>
+
+        <!-- Rings -->
+        <div class="category-item">
+
+            <img src="assets/image/ring/Ringss.webp" alt="Rings">
+            <span>Rings</span>
+
+        </div>
+
+        <!-- Bracelets -->
+        <div class="category-item">
+
+            <img src="assets/image/bracelet/Bracelets_1.webp" alt="Bracelets">
+            <span>Bracelets</span>
+
+        </div>
+
+        <!-- Pendants -->
+        <div class="category-item">
+
+            <img src="assets/image/ring/pendent 2.webp" alt="Pendants">
+            <span>Pendants</span>
+
+        </div>
+
+        <!-- Earrings -->
+        <div class="category-item">
+
+            <img src="assets/image/ring/Earrings_2.webp" alt="Earrings">
+            <span>Earrings</span>
+
+        </div>
+
+        <!-- Men in Silver -->
+        <div class="category-item">
+
+            <img src="assets/image/ring/father.webp" alt="Men in Silver">
+            <span>Men in Silver</span>
+
+        </div>
+
+        <!-- Anklets -->
+        <div class="category-item">
+
+            <img src="assets/image/bracelet/anklets.webp" alt="Anklets">
+            <span>Anklets</span>
+
+        </div>
+
+        <!-- Chains -->
+        <div class="category-item">
+
+            <img src="assets/image/bracelet/Chain.webp" alt="Chains">
+            <span>Chains</span>
+
+        </div>
+
+        <!-- Mangalsutras -->
+        <div class="category-item">
+
+            <img src="assets/image/bracelet/Mangalsutras.webp" alt="Mangalsutras">
+            <span>Mangalsutras</span>
+
+        </div>
+
+        <!-- Sets -->
+        <div class="category-item">
+            <img src="assets/image/bracelet/Sets.webp" alt="Sets">
+            <span>Sets</span>
+        </div>
+
+        <!-- Nose Pins -->
+        <div class="category-item">
+            <img src="assets/image/ring/Nose_Pins_.webp" alt="Nose Pins">
+            <span>Nose Pins</span>
+        </div>
+
+        <!-- Personalised -->
+        <div class="category-item">
+            <img src="assets/image/ring/Personalised_.webp" alt="Personalised Jewellery">
+            <span>Personalised</span>
+        </div>
+
+        <!-- Perfumes -->
+        <div class="category-item">
+            <img src="assets/image/ring/perfumes.webp" alt="Perfumes">
+            <span>Perfumes</span>
+        </div>
+
+        <!-- Toe Rings -->
+        <div class="category-item">
+            <img src="assets/image/ring/toe_rings.webp" alt="Toe Rings">
+            <span>Toe Rings</span>
+
+        </div>
+
+        <!-- New Launch -->
+        <div class="category-item">
+            
+                <img src="assets/image/ring/fresh_drops.webp" alt="New Launch">
+                <span>New Launch</span>
+        
+        </div>
+
+    </div>
+    <!--Promise card-->
+    <div class="promise-section">
+
+        <div class="promise-card">
+            <div class="icon-box">
+                <i class="fa-solid fa-medal"></i>
+            </div>
+            <div class="text">
+                <h4>925 Fine</h4>
+                <p>Silver</p>
+            </div>
+        </div>
+
+        <div class="promise-card">
+            <div class="icon-box">
+                <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <div class="text">
+                <h4>6-Month</h4>
+                <p>Warranty</p>
+            </div>
+        </div>
+
+        <div class="promise-card">
+            <div class="icon-box">
+                <i class="fa-regular fa-gem"></i>
+            </div>
+            <div class="text">
+                <h4>Lifetime</h4>
+                <p>Plating</p>
+            </div>
+        </div>
+
+        <div class="promise-card">
+            <div class="icon-box">
+                <i class="fa-solid fa-arrow-rotate-left"></i>
+            </div>
+            <div class="text">
+                <h4>Easy 15 Days</h4>
+                <p>Return</p>
+            </div>
+        </div>
+
+    </div>
+    <!--Gender banner-->
+
+    <section class="shop-section">
+
+        <div class="shop-card men">
+            <div class="content">
+                <a href="#" class="shop-btn">SHOP FOR HIM ▸</a>
+            </div>
+            </a>
+
+            <img src="assets/image/banner/adit.png" alt="Shop For Him" class="model">
+
+        </div>
+
+        <div class="shop-card women">
+            <div class="content">
+                <a href="#" class="shop-btn">SHOP FOR HER ▸</a>
+            </div>
+
+            <img src="assets/image/banner/kriti67.png" alt="Shop For Her" class="model">
+
+        </div>
+
+    </section>
+    <!-- MOST GIFTED SECTION -->
+    <section class="most-gifted">
+
+        <div class="section-title">
+            <h2>MOST GIFTED</h2>
+        </div>
+
+        <div class="product-wrapper">
+
+            <!-- Card 1 -->
+            <div class="product-card">
+
+                <div class="product-media">
+                    <div class="badge">Bestseller</div>
+                   <!-- Product 1 -->
+<div
+    class="wishlist wishlist-btn"
+    data-id="1"
+    data-name="Silver Classic Solitaire Ring"
+    data-price="3199"
+    data-image="assets/image/bracelet/Golden Star.webp">
+    ♡
+</div>
+
+
+                    <img src="assets/image/bracelet/Golden Star.webp" alt="" class="main-img">
+                    <img src="assets/image/bracelet/Golden Star 2.webp" alt="" class="hover-img">
+
+                    <video class="product-video" controls muted>
+                        <source src="assets/video/Golden Star.mp4" type="video/mp4">
+                    </video>
+
+                </div>
+
+                <div class="rating">⭐ 4.9 | 289</div>
+
+                <p class="price">
+                    ₹3,199
+                    <span class="old-price">₹5,199</span>
+                </p>
+
+                <p class="name">Silver Classic Solitaire Ring</p>
+
+                <p class="offer">
+                    Get it for <span>₹2,879</span> with coupon
+                </p>
+
+                <button
+    class="btn add-to-cart"
+    data-id="1"
+    data-name="Silver Classic Solitaire Ring"
+    data-price="3199"
+    data-image="assets/image/bracelet/Golden Star.webp">
+    Add to Cart
+</button>
+
+            </div>
+
+            <!-- Card 2 -->
+            <div class="product-card">
+
+                <div class="product-media">
+                    <div class="badge">Bestseller</div>
+                   <div class="wishlist wishlist-btn"
+     data-id="2"
+     data-name="Silver Zircon Ring"
+     data-price="3199"
+     data-image="assets/image/bracelet/Silver Zircon.webp">
+    ♡
+</div>
+                    <img src="assets/image/bracelet/Silver Zircon.webp" alt="" class="main-img">
+                    <img src="assets/image/bracelet/Silver Zircon 2.webp" alt="" class="hover-img">
+
+                    <video class="product-video" controls muted>
+                        <source src="assets/video/Silver Zircon.mp4" type="video/mp4">
+                    </video>
+
+                </div>
+
+                <div class="rating">⭐ 4.9 | 289</div>
+
+                <p class="price">
+                    ₹3,199
+                    <span class="old-price">₹5,199</span>
+                </p>
+
+                <p class="name">Silver Classic Solitaire Ring</p>
+
+                <p class="offer">
+                    Get it for <span>₹2,879</span> with coupon
+                </p>
+
+                <button class="btn add-to-cart"
+        data-id="2"
+        data-name="Silver Zircon Ring"
+        data-price="3199"
+        data-image="assets/image/bracelet/Silver Zircon.webp">
+    Add to Cart
+</button>
+
+            </div>
+
+            <!-- Card 3 -->
+            <div class="product-card">
+
+                <div class="product-media">
+                    <div class="badge">Bestseller</div>
+                    <div class="wishlist wishlist-btn"
+     data-id="3"
+     data-name="Rose Gold Bracelet"
+     data-price="2899"
+     data-image="assets/image/bracelet/Rose Gold.webp">
+    ♡
+</div>
+                    <img src="assets/image/bracelet/Drizzle Drop Earrings.webp" alt="" class="main-img">
+                    <img src="assets/image/bracelet/Drizzle Drop Earrings 2.webp" alt="" class="hover-img">
+
+                    <video class="product-video" controls muted>
+                        <source src="assets/video/Drizzle Drop Earrings.mp4" type="video/mp4">
+                    </video>
+
+                </div>
+
+                <div class="rating">⭐ 4.9 | 289</div>
+
+                <p class="price">
+                    ₹3,199
+                    <span class="old-price">₹5,199</span>
+                </p>
+
+                <p class="name">Silver Classic Solitaire Ring</p>
+
+                <p class="offer">
+                    Get it for <span>₹2,879</span> with coupon
+                </p>
+
+                <button class="btn add-to-cart"
+        data-id="3"
+        data-name="Rose Gold Bracelet"
+        data-price="2899"
+        data-image="assets/image/bracelet/Rose Gold.webp">
+    Add to Cart
+</button>
+
+            </div>
+
+            <!-- Card 4 -->
+            <div class="product-card">
+
+                <div class="product-media">
+                    <div class="badge">Bestseller</div>
+                   <div class="wishlist wishlist-btn"
+     data-id="4"
+     data-name="Rose Gold Bracelet"
+     data-price="2899"
+     data-image="assets/image/bracelet/Rose Gold.webp">
+    ♡
+</div>
+                    <a href="https://www.giva.co/products/golden-butterfly-studded-affair-earrings">
+                        <img src="assets/image/bracelet/Golden Butterfly.webp" alt="" class="main-img">
+                        <img src="assets/image/bracelet/Butterfly.webp" alt="" class="hover-img">
+
+                        <video class="product-video" controls muted>
+                            <source src="assets/video/Golden Butterfly.mp4" type="video/mp4">
+                        </video>
+                    </a>
+                </div>
+
+                <div class="rating">⭐ 4.9 | 289</div>
+
+                <p class="price">
+                    ₹3,199
+                    <span class="old-price">₹5,199</span>
+                </p>
+
+                <p class="name">Silver Classic Solitaire Ring</p>
+
+                <p class="offer">
+                    Get it for <span>₹2,879</span> with coupon
+                </p>
+
+               <button class="btn add-to-cart"
+        data-id="4"
+        data-name="Rose Gold Bracelet"
+        data-price="2899"
+        data-image="assets/image/bracelet/Rose Gold.webp">
+    Add to Cart
+</button>
+
+            </div>
+
+
+            <!--card 5-->
+
+            <div class="product-card">
+
+                <div class="product-media">
+                    <div class="badge">Bestseller</div>
+                     <div class="wishlist wishlist-btn"
+     data-id="5"
+     data-name="Rose Gold Bracelet"
+     data-price="2899"
+     data-image="assets/image/bracelet/Rose Gold.webp">
+    ♡
+</div>
+                    <img src="assets/image/bracelet/Rose Gold.webp" alt="" class="main-img">
+                    <img src="assets/image/bracelet/Rose Gold 1.webp" alt="" class="hover-img">
+
+                    <video class="product-video" controls muted>
+                        <source src="assets/video/Rose Gold.mp4" type="video/mp4">
+                    </video>
+
+                </div>
+
+                <div class="rating">⭐ 4.9 | 289</div>
+
+                <p class="price">
+                    ₹3,199
+                    <span class="old-price">₹5,199</span>
+                </p>
+
+                <p class="name">Rose Gold Pendant</p>
+
+                <p class="offer">
+                    Get it for <span>₹2,879</span> with coupon
+                </p>
+ <button class="btn add-to-cart"
+        data-id="5"
+        data-name="Rose Gold Bracelet"
+        data-price="2899"
+        data-image="assets/image/bracelet/Rose Gold.webp">
+    Add to Cart
+</button>
+
+            </div>
+
+            <!--card 6-->
+            <div class="product-card">
+
+                <div class="product-media">
+                    <div class="badge">Bestseller</div>
+                     <div class="wishlist wishlist-btn"
+     data-id="6"
+     data-name="Rose Gold Bracelet"
+     data-price="2899"
+     data-image="assets/image/bracelet/Rose Gold.webp">
+    ♡
+</div>
+
+                    <img src="assets/image/bracelet/Snowflake Studs.webp" alt="" class="main-img">
+                    <img src="assets/image/bracelet/Snowflake Studs1.webp" alt="" class="hover-img">
+
+                    <video class="product-video" controls muted>
+                        <source src="assets/video/Snowflake Studs.mp4" type="video/mp4">
+                    </video>
+
+                </div>
+
+                <div class="rating">⭐ 4.9 | 289</div>
+
+                <p class="price">
+
+                    ₹1,999
+                    <span class="old-price">₹5,199</span>
+                </p>
+
+                <p class="name">Silver Flowery Snowflake Studs</p>
+
+                <p class="offer">
+                    Get it for <span>Sale price
+                        ₹1,999
+                        Regular price
+                        ₹3,799</span> with coupon
+                </p>
+
+                 <button class="btn add-to-cart"
+        data-id="6"
+        data-name="Rose Gold Bracelet"
+        data-price="2899"
+        data-image="assets/image/bracelet/Rose Gold.webp">
+    Add to Cart
+</button>
+
+            </div>
+            <!--card 7-->
+            <div class="product-card">
+
+                <div class="product-media">
+                    <div class="badge">Bestseller</div>
+                     <div class="wishlist wishlist-btn"
+     data-id="7"
+     data-name="Rose Gold Bracelet"
+     data-price="2899"
+     data-image="assets/image/bracelet/Rose Gold.webp">
+    ♡
+</div>
+                    <a href="https://www.giva.co/products/two-layer-ring-in-yellow-gold">
+                        <img src="assets/image/bracelet/Daze Ring.webp" alt="" class="main-img">
+                        <img src="assets/image/bracelet/Daze Ring1.webp" alt="" class="hover-img">
+
+                        <video class="product-video" controls muted>
+                            <source src="assets/video/Daze Ring.mp4" type="video/mp4">
+                        </video>
+                    </a>
+                </div>
+
+                <div class="rating">⭐ 4.9 | 289</div>
+
+                <p class="price">
+                    ₹1,999
+                    <span class="old-price">₹5,199</span>
+                </p>
+
+                <p class="name">Golden Daze Ring</p>
+
+                <p class="offer">
+                    <span>Sale price
+                        ₹1,999
+                        Regular price
+                        ₹3,599</span>
+                </p>
+
+                <button class="btn add-to-cart"
+        data-id="7"
+        data-name="Rose Gold Bracelet"
+        data-price="2899"
+        data-image="assets/image/bracelet/Rose Gold.webp">
+    Add to Cart
+</button>
+
+            </div>
+            <!--card 8-->
+            <div class="product-card">
+
+                <div class="product-media">
+                    <div class="badge">Bestseller</div>
+                     <div class="wishlist wishlist-btn"
+     data-id="8"
+     data-name="Rose Gold Bracelet"
+     data-price="2899"
+     data-image="assets/image/bracelet/Rose Gold.webp">
+    ♡
+</div>
+
+                    <img src="assets/image/bracelet/Solitaire Ring.webp" alt="" class="main-img">
+                    <img src="assets/image/bracelet/Solitaire Ring1.webp" alt="" class="hover-img">
+
+                    <video class="product-video" controls muted>
+                        <source src="assets/video/Solitaire Ring.mp4" type="video/mp4">
+                    </video>
+
+                </div>
+
+                <div class="rating">⭐ 4.9 | 289</div>
+
+                <p class="price">
+                    ₹3,199
+                    <span class="old-price">Regular price
+                        ₹8,399</span>
+                </p>
+
+                <p class="name">Silver Classic Solitaire Ring</p>
+
+                <p class="offer">
+                    <span>PRICE DROP!</span>
+                </p>
+
+               <button class="btn add-to-cart"
+        data-id="8"
+        data-name="Rose Gold Bracelet"
+        data-price="2899"
+        data-image="assets/image/bracelet/Rose Gold.webp">
+    Add to Cart
+</button>
+
+            </div>
+            <!--card 9-->
+            <div class="product-card">
+
+                <div class="product-media">
+                    <div class="badge">Bestseller</div>
+                    <div class="wishlist wishlist-btn"
+     data-id="9"
+     data-name="Rose Gold Bracelet"
+     data-price="2899"
+     data-image="assets/image/bracelet/Rose Gold.webp">
+    ♡
+</div>
+
+                    <img src="assets/image/bracelet/Ferns Bracelet.webp" alt="" class="main-img">
+                    <img src="assets/image/bracelet/Ferns Bracelet1.webp" alt="" class="hover-img">
+
+                    <video class="product-video" controls muted>
+                        <source src="assets/video/Ferns Bracelet.mp4" type="video/mp4">
+                    </video>
+
+                </div>
+
+                <div class="rating">⭐ 4.9 | 289</div>
+
+                <p class="price">
+
+                    ₹1,999
+                    <span class="old-price">₹3,999</span>
+                </p>
+
+                <p class="name">Silver Zircon Ferns Bracelet</p>
+
+                <p class="offer">
+                    <span>PRICE DROP!</span>
+                </p>
+ <button class="btn add-to-cart"
+        data-id="9"
+        data-name="Rose Gold Bracelet"
+        data-price="2899"
+        data-image="assets/image/bracelet/Rose Gold.webp">
+    Add to Cart
+</button>
+
+            </div>
+            <!--card10 -->
+            <div class="product-card">
+
+                <div class="product-media">
+                    <div class="badge">Bestseller</div>
+                     <div class="wishlist wishlist-btn"
+     data-id="10"
+     data-name="Rose Gold Bracelet"
+     data-price="2899"
+     data-image="assets/image/bracelet/Rose Gold.webp">
+    ♡
+</div>
+
+                    <img src="assets/image/bracelet/Queens Necklace.webp" alt="" class="main-img">
+                    <img src="assets/image/bracelet/Queens Necklace1.webp" alt="" class="hover-img">
+
+                    <video class="product-video" controls muted>
+                        <source src="assets/video/Queens Necklace.mp4" type="video/mp4">
+                    </video>
+
+                </div>
+
+                <div class="rating">⭐ 4.9 | 289</div>
+
+                <p class="price">
+
+                    ₹1,999
+                    <span class="old-price">₹5,199</span>
+                </p>
+
+                <p class="name">Silver Queens Necklace</p>
+
+                <p class="offer">
+                    <span>PRICE DROP!</span>
+                </p>
+
+                <button class="btn add-to-cart"
+        data-id="10"
+        data-name="Rose Gold Bracelet"
+        data-price="2899"
+        data-image="assets/image/bracelet/Rose Gold.webp">
+    Add to Cart
+</button>
+            </div>
+            <!--card 11-->
+            <div class="product-card">
+
+                <div class="product-media">
+                    <div class="badge">Bestseller</div>
+                     <div class="wishlist wishlist-btn"
+     data-id="11"
+     data-name="Rose Gold Bracelet"
+     data-price="2899"
+     data-image="assets/image/bracelet/Rose Gold.webp">
+    ♡
+</div>
+
+                    <img src="assets/image/bracelet/Eye Anklet.webp" alt="" class="main-img">
+                    <img src="assets/image/bracelet/Eye Anklet1.webp" alt="" class="hover-img">
+
+                    <video class="product-video" controls muted>
+                        <source src="assets/video/Eye Anklet.mp4" type="video/mp4">
+                    </video>
+
+                </div>
+
+                <div class="rating">⭐ 4.9 | 289</div>
+
+                <p class="price">
+                    ₹2,899
+
+
+                    <span class="old-price">₹5,199</span>
+                </p>
+
+                <p class="name">Silver Blue Evil Eye Anklet</p>
+
+                <p class="offer">
+                    <span>Rregular Price</span>
+                </p>
+
+                 <button class="btn add-to-cart"
+        data-id="11"
+        data-name="Rose Gold Bracelet"
+        data-price="2899"
+        data-image="assets/image/bracelet/Rose Gold.webp">
+    Add to Cart
+</button>
+
+            </div>
+            <!--card 12-->
+            <div class="product-card">
+
+                <div class="product-media">
+                    <div class="badge">Bestseller</div>
+                    <div class="wishlist wishlist-btn"
+     data-id="12"
+     data-name="Rose Gold Bracelet"
+     data-price="2899"
+     data-image="assets/image/bracelet/Rose Gold.webp">
+    ♡
+</div>
+                    <a href="https://www.giva.co/products/silver-beautiful-vanki-ring">
+                        <img src="assets/image/bracelet/Vanki Ring.webp" alt="" class="main-img">
+                        <img src="assets/image/bracelet/Vanki Ring1.webp" alt="" class="hover-img">
+
+                        <video class="product-video" controls muted>
+                            <source src="assets/video/Vanki Ring.mp4" type="video/mp4">
+                        </video>
+                    </a>
+                </div>
+
+                <div class="rating">⭐ 4.9 | 289</div>
+
+                <p class="price">
+                    ₹1,999
+
+
+                    <span class="old-price">
+                        ₹4,199
+
+                    </span>
+                </p>
+
+                <p class="name">Kriti Sanon Silver Beautiful Vanki Ring</p>
+
+                <p class="offer">
+                    <span>PRICE DROP!</span>
+                </p>
+
+                 <button class="btn add-to-cart"
+        data-id="12"
+        data-name="Rose Gold Bracelet"
+        data-price="2899"
+        data-image="assets/image/bracelet/Rose Gold.webp">
+    Add to Cart
+</button>
+
+            </div>
+        </div>
+
+        <button class="custom-button">View More</button>
+
+    </section>
+    <!--coupan-->
+    <div class="coupan">
+
+        <img src="assets/image/banner/coupon.webp" alt="Coupon Banner">
+
+    </div>
+    <!--luxury-section-->
+    <section class="luxury-section">
+
+        <div class="luxury-banner">
+            <h2>Luxury Within Reach</h2>
+        </div>
+
+        <div class="luxury-cards">
+
+            <div class="luxury-card">
+                Under ₹1499
+
+            </div>
+
+            <div class="luxury-card">
+
+                Under ₹1999
+            </div>
+
+            <div class="luxury-card premium">
+                Premium Gifts
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--promo-section-->
+    <section class="promo-section">
+
+        <div class="top-banners">
+
+            <div class="banner">
+                <img src="assets/image/banner/D.Silver.Affair.webp" alt="">
+            </div>
+
+            <div class="banner">
+                <img src="assets/image/banner/hot right now.webp" alt="">
+            </div>
+
+        </div>
+
+
+        <div class="bottom-banner">
+            <img src="assets/image/banner/desk.carousel.top.webp" alt="">
+        </div>
+
+    </section>
+    <!--shop-colour-->
+    <section class="shop-colour">
+
+        <h2 class="colour-title">Shop by Colour</h2>
+
+        <div class="colour-wrapper">
+
+            <!-- Card 1 -->
+
+            <div class="colour-card">
+                <img src="assets/image/bracelet/pure silver.webp" alt="Pure Silver">
+
+                <div class="colour-dot silver"></div>
+
+
+            </div>
+
+            <!-- Card 2 -->
+
+            <div class="colour-card">
+                <img src="assets/image/bracelet/gold plated.webp" alt="Gold Plated">
+
+                <div class="colour-dot gold"></div>
+
+
+            </div>
+
+            <!-- Card 3 -->
+
+            <div class="colour-card">
+                <img src="assets/image/bracelet/rose gold plated.webp" alt="Rose Gold">
+
+                <div class="colour-dot rose"></div>
+
+
+            </div>
+
+            <!-- Card 4 -->
+
+            <div class="colour-card">
+                <img src="assets/image/bracelet/oxidised silver.webp" alt="Oxidised Silver">
+
+                <div class="colour-dot oxidised"></div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--new-launch-section-->
+    <!-- New Launch Section -->
+    <section class="new-launch-section">
+
+        <!-- Banner -->
+        <div class="launch-banner">
+            <img src="assets/image/banner/D.newlaunch.webp" alt="New Launch">
+        </div>
+
+        <!-- Category Slider -->
+        <div class="category-slider">
+
+            <!-- Previous Button -->
+            <button class="slider-btn prev">&#10094;</button>
+
+            <!-- Categories -->
+            <div class="category-wrapper">
+
+                <div class="category-card">
+                    <span class="new-tag">✦ New</span>
+                    <img src="assets/image/bracelet/ring23.png" alt="Rings">
+                    <h3>Rings</h3>
+                </div>
+
+                <div class="category-card">
+                    <span class="new-tag">✦ New</span>
+                    <img src="assets/image/bracelet/Bracelets 2.png" alt="Bracelets">
+                    <h3>Bracelets</h3>
+                </div>
+
+                <div class="category-card">
+                    <span class="new-tag">✦ New</span>
+                    <img src="assets/image/bracelet/anklets.png" alt="Anklets">
+                    <h3>Anklets</h3>
+                </div>
+
+                <div class="category-card">
+                    <span class="new-tag">✦ New</span>
+                    <img src="assets/image/bracelet/earrings.png" alt="Earrings">
+                    <h3>Earrings</h3>
+                </div>
+
+                <div class="category-card">
+                    <span class="new-tag">✦ New</span>
+                    <img src="assets/image/bracelet/pendants 4.png" alt="Pendants">
+                    <h3>Pendants</h3>
+                </div>
+
+                <div class="category-card">
+                    <span class="new-tag">✦ New</span>
+                    <img src="assets/image/bracelet/mens.png" alt="Mens">
+                    <h3>Mens</h3>
+                </div>
+
+                <div class="category-card">
+                    <span class="new-tag">✦ New</span>
+                    <img src="assets/image/bracelet/perfume giva.png" alt="Perfumes">
+                    <h3>Perfumes</h3>
+                </div>
+
+                <div class="category-card">
+                    <span class="new-tag">✦ New</span>
+                    <img src="assets/image/bracelet/sets 2.png" alt="Sets">
+                    <h3>Sets</h3>
+                </div>
+
+                <div class="category-card">
+                    <span class="new-tag">✦ New</span>
+                    <img src="assets/image/bracelet/personalised.png" alt="Personalised">
+                    <h3>Personalised</h3>
+                </div>
+
+                <div class="category-card">
+                    <span class="new-tag">✦ New</span>
+                    <img src="assets/image/bracelet/chain 2.png" alt="Chain">
+                    <h3>Chain</h3>
+                </div>
+
+            </div>
+            <!-- End category-wrapper -->
+
+            <!-- Next Button -->
+            <button class="slider-btn next">&#10095;</button>
+
+        </div>
+        <!-- End category-slider -->
+
+    </section>
+    <!-- End new-launch-section -->
+    <!--Men Collection-->
+    <section class="mens-collection">
+
+        <h2>Exclusive Men’s Collections</h2>
+
+        <div class="mens-wrapper">
+
+            <!-- Card 1 -->
+            <div class="mens-card">
+                <img src="assets/image/bracelet/men's silver chain.png" alt="Silver Chains">
+
+                <div class="card-label">
+                    <span class="title">Silver Chains</span>
+                    <span class="sub-title">For Him</span>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="mens-card">
+                <img src="assets/image/bracelet/men's silver bracelets.png" alt="Silver Bracelets">
+
+                <div class="card-label">
+                    <span class="title">Silver Bracelets</span>
+                    <span class="sub-title">For Him</span>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+    <!--Shop by Bond-->
+    <section class="shop-bond">
+
+        <h2>Shop by Bond</h2>
+
+        <div class="bond-wrapper">
+
+            <div class="bond-card">
+                <img src="assets/image/bracelet/wify.png" alt="">
+                <h3>Wife</h3>
+            </div>
+
+            <div class="bond-card">
+                <img src="assets/image/bracelet/husband.png" alt="">
+                <h3>Husband</h3>
+            </div>
+
+            <div class="bond-card">
+                <img src="assets/image/bracelet/mother.png" alt="">
+                <h3>Mother</h3>
+            </div>
+
+            <div class="bond-card">
+                <img src="assets/image/bracelet/brother.png" alt="">
+                <h3>Brothers</h3>
+            </div>
+
+            <div class="bond-card">
+                <img src="assets/image/bracelet/sister.png" alt="">
+                <h3>Sister</h3>
+            </div>
+
+
+            <div class="bond-card">
+                <img src="assets/image/bracelet/friends.png" alt="">
+                <h3>Friends</h3>
+            </div>
+
+        </div>
+
+    </section>
+    <!--latest-collection-->
+    <section class="latest-jewelry-section">
+
+        <button class="latest-prev">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <button class="latest-next">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+        <h2>Latest Collections</h2>
+
+        <div class="latest-jewelry-wrapper">
+
+            <!-- Card 1 -->
+
+            <div class="latest-jewelry-card">
+                <img src="assets/image/banner/thalassa_banner.png" class="latest-banner-image" alt="">
+                <div class="latest-product-row">
+                    <div class="latest-product-card"><img src="assets/image/bracelet/thalassa1.webp" alt=""></div>
+                    <div class="latest-product-card"><img src="assets/image/bracelet/thalassa2.webp" alt=""></div>
+                    <div class="latest-product-card"><img src="assets/image/bracelet/thalassa3.webp" alt=""></div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="latest-jewelry-card">
+
+                <img src="assets/image/banner/pearl-fectly.png" class="latest-banner-image" alt="">
+                <div class="latest-product-row">
+                    <div class="latest-product-card"><img src="assets/image/bracelet/pearl-fectly1.webp" alt=""></div>
+                    <div class="latest-product-card"><img src="assets/image/bracelet/pearl-fectly2.webp" alt=""></div>
+                    <div class="latest-product-card"><img src="assets/image/bracelet/pearl-fectly3.webp" alt=""></div>
+                </div>
+
+            </div>
+
+            <!-- Card 3 -->
+            <div class="latest-jewelry-card">
+
+                <img src="assets/image/banner/all your.png" class="latest-banner-image" alt="">
+                <div class="latest-product-row">
+                    <div class="latest-product-card"><img src="assets/image/bracelet/all your1.webp" alt=""></div>
+                    <div class="latest-product-card"><img src="assets/image/bracelet/all your2.webp" alt=""></div>
+                    <div class="latest-product-card"><img src="assets/image/bracelet/all your3.webp" alt=""></div>
+                </div>
+
+            </div>
+
+            <!-- Card 4 -->
+            <div class="latest-jewelry-card">
+
+                <img src="assets/image/banner/Glow_in_Motion_.webp" class="latest-banner-image" alt="">
+                <div class="latest-product-row">
+                    <div class="latest-product-card"><img src="assets/image/bracelet/glow collection1.webp" alt="">
+                    </div>
+                    <div class="latest-product-card"><img src="assets/image/bracelet/glow collection2.webp" alt="">
+                    </div>
+                    <div class="latest-product-card"><img src="assets/image/bracelet/glow collection3.webp" alt="">
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Card 5 -->
+            <div class="latest-jewelry-card">
+
+                <img src="assets/image/banner/fresh drop.png" class="latest-banner-image" alt="">
+                <div class="latest-product-row">
+                    <div class="latest-product-card"><img src="assets/image/bracelet/fresh drop1.webp" alt=""></div>
+                    <div class="latest-product-card"><img src="assets/image/bracelet/fresh drop2.webp" alt=""></div>
+                    <div class="latest-product-card"><img src="assets/image/bracelet/fresh drop3.webp" alt=""></div>
+                </div>
+
+            </div>
+
+            <!-- Card 6 -->
+            <div class="latest-jewelry-card">
+
+                <img src="assets/image/banner/shakti collection.png" class="latest-banner-image" alt="">
+                <div class="latest-product-row">
+                    <div class="latest-product-card"><img src="assets/image/bracelet/shakti 1.webp" alt=""></div>
+                    <div class="latest-product-card"><img src="assets/image/bracelet/shakti 2.webp" alt=""></div>
+                    <div class="latest-product-card"><img src="assets/image/bracelet/shakti 3.webp" alt=""></div>
+                </div>
+
+            </div>
+
+            <!-- Card 7 -->
+            <div class="latest-jewelry-card">
+
+                <img src="assets/image/banner/piercing.png" class="latest-banner-image" alt="">
+                <div class="latest-product-row">
+                    <div class="latest-product-card"><img src="assets/image/bracelet/piercing 1.webp" alt=""></div>
+                    <div class="latest-product-card"><img src="assets/image/bracelet/piercing 2.webp" alt=""></div>
+                    <div class="latest-product-card"><img src="assets/image/bracelet/piercing 3.webp" alt=""></div>
+                </div>
+
+            </div>
+
+            <!-- Card 8 -->
+            <div class="latest-jewelry-card">
+
+                <img src="assets/image/banner/Gemstone_Collection_.webp" class="latest-banner-image" alt="">
+                <div class="latest-product-row">
+                    <div class="latest-product-card"><img src="assets/image/bracelet/gemstone1.webp" alt=""></div>
+                    <div class="latest-product-card"><img src="assets/image/bracelet/gemstone2.webp" alt=""></div>
+                    <div class="latest-product-card"><img src="assets/image/bracelet/gemstone 3.webp" alt=""></div>
+                </div>
+
+            </div>
+
+            <!-- Card 9 -->
+            <div class="latest-jewelry-card">
+
+                <img src="assets/image/banner/heart 3.png" class="latest-banner-image" alt="">
+                <div class="latest-product-row">
+                    <div class="latest-product-card"><img src="assets/image/bracelet/heart want 1.webp" alt=""></div>
+                    <div class="latest-product-card"><img src="assets/image/bracelet/heart want 2.webp" alt=""></div>
+                    <div class="latest-product-card"><img src="assets/image/bracelet/heart want 3.webp" alt=""></div>
+                </div>
+
+            </div>
+
+            <!-- Card 10 -->
+            <div class="latest-jewelry-card">
+
+                <img src="assets/image/banner/givaboo.png" class="latest-banner-image" alt="">
+                <div class="latest-product-row">
+                    <div class="latest-product-card"><img src="assets/image/bracelet/mascot-collection1.webp" alt="">
+                    </div>
+                    <div class="latest-product-card"><img src="assets/image/bracelet/mascot-collection2.webp" alt="">
+                    </div>
+                    <div class="latest-product-card"><img src="assets/image/bracelet/mascot-collection3.webp" alt="">
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Card 11 -->
+            <div class="latest-jewelry-card">
+
+                <img src="assets/image/banner/wings_of_wonder_banner.png" class="latest-banner-image" alt="">
+                <div class="latest-product-row">
+                    <div class="latest-product-card"><img src="assets/image/bracelet/wings-of-wonder1.webp" alt="">
+                    </div>
+                    <div class="latest-product-card"><img src="assets/image/bracelet/wings-of-wonder2.webp" alt="">
+                    </div>
+                    <div class="latest-product-card"><img src="assets/image/bracelet/wings-of-wonder3.webp" alt="">
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Card 12 -->
+            <div class="latest-jewelry-card">
+
+                <img src="assets/image/banner/sky_high.png" class="latest-banner-image" alt="">
+                <div class="latest-product-row">
+                    <div class="latest-product-card"><img src="assets/image/bracelet/Sky_High_1.webp" alt=""></div>
+                    <div class="latest-product-card"><img src="assets/image/bracelet/Sky_High_2.webp" alt=""></div>
+                    <div class="latest-product-card"><img src="assets/image/bracelet/Sky_High_3.webp" alt=""></div>
+                </div>
+
+            </div>
+
+            <!-- Card 13 -->
+            <div class="latest-jewelry-card">
+
+                <img src="assets/image/banner/stackable-collection.png" class="latest-banner-image" alt="">
+                <div class="latest-product-row">
+                    <div class="latest-product-card"><img src="assets/image/bracelet/stackable-collection1.webp" alt="">
+                    </div>
+                    <div class="latest-product-card"><img src="assets/image/bracelet/stackable-collection 2.webp"
+                            alt=""></div>
+                    <div class="latest-product-card"><img src="assets/image/bracelet/stackable-collection 3.webp"
+                            alt=""></div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!--Men jewelry card-->
+    <section class="mens-jewelry-section">
+
+        <!-- Banner -->
+        <div class="desk-carousel">
+            <img src="assets/image/banner/Desk.carousel.webp" alt="Men's Jewellery Banner">
+        </div>
+
+        <!-- Products -->
+        <div class="mens-jewelry-wrapper">
+
+            <!-- Card 1 -->
+
+            <div class="mens-jewelry-card">
+                <div class="mens-jewelry-image">
+                    <span class="mens-wishlist-btn">
+                        <i class="fa-regular fa-heart"></i>
+                    </span>
+
+                    <img src="assets/image/bracelet/Aditya Roy Kapur.webp" alt="">
+
+                    <div class="mens-product-rating">
+                        4.4 ⭐ | 63
+                    </div>
+                </div>
+
+                <div class="mens-jewelry-content">
+                    <div class="mens-product-price">
+                        ₹8,699 <span>₹15,399</span>
+                    </div>
+
+                    <h3 class="mens-product-title">
+                        Aditya Roy Kapur Silver Classy Link Bracelet
+                    </h3>
+
+                    <p class="mens-product-offer">
+                        FREE GIFT - Father's Day Special
+                    </p>
+
+                    <button class="mens-cart-btn">Add to Cart</button>
+                </div>
+
+            </div>
+
+            <!-- Card 2 -->
+
+            <div class="mens-jewelry-card">
+
+                <div class="mens-jewelry-image">
+                    <span class="mens-wishlist-btn">
+                        <i class="fa-regular fa-heart"></i>
+                    </span>
+
+                    <img src="assets/image/bracelet/Chain For Him.webp" alt="">
+
+                    <div class="mens-product-rating">
+                        4.4 ⭐ | 61
+                    </div>
+                </div>
+
+                <div class="mens-jewelry-content">
+                    <div class="mens-product-price">
+                        ₹6,399 <span>₹10,199</span>
+                    </div>
+
+                    <h3 class="mens-product-title">
+                        Aditya Roy Kapur Silver Verdure Chain For Him
+                    </h3>
+
+                    <p class="mens-product-offer">
+                        FREE GIFT - Father's Day Special
+                    </p>
+
+                    <button class="mens-cart-btn">Add to Cart</button>
+                </div>
+
+            </div>
+
+            <!-- Card 3 -->
+
+            <div class="mens-jewelry-card">
+
+                <div class="mens-jewelry-image">
+                    <span class="mens-wishlist-btn">
+                        <i class="fa-regular fa-heart"></i>
+                    </span>
+
+                    <img src="assets/image/bracelet/Band For Him.webp" alt="">
+
+                    <div class="mens-product-rating">
+                        4.7 ⭐ | 70
+                    </div>
+                </div>
+
+                <div class="mens-jewelry-content">
+                    <div class="mens-product-price">
+                        ₹4,599 <span>₹7,999</span>
+                    </div>
+
+                    <h3 class="mens-product-title">
+                        Aditya Roy Kapur Silver Majesty Band For Him
+                    </h3>
+
+                    <p class="mens-product-offer">
+                        FREE GIFT - Father's Day Special
+                    </p>
+
+                    <button class="mens-cart-btn">Add to Cart</button>
+                </div>
+
+            </div>
+
+            <!-- Card 4 -->
+
+            <div class="mens-jewelry-card">
+
+                <div class="mens-jewelry-image">
+                    <span class="mens-wishlist-btn">
+                        <i class="fa-regular fa-heart"></i>
+                    </span>
+
+                    <img src="assets/image/bracelet/Ring For Him.webp" alt="">
+
+                    <div class="mens-product-rating">
+                        4.8 ⭐ | 33
+                    </div>
+                </div>
+
+                <div class="mens-jewelry-content">
+                    <div class="mens-product-price">
+                        ₹3,099 <span>₹4,899</span>
+                    </div>
+
+                    <h3 class="mens-product-title">
+                        Aditya Roy Kapur Silver Czar Ring For Him
+                    </h3>
+
+                    <p class="mens-product-offer">
+                        FREE GIFT - Father's Day Special
+                    </p>
+
+                    <button class="mens-cart-btn">Add to Cart</button>
+                </div>
+
+            </div>
+            <!-- View More -->
+            <div class="mens-view-more">
+
+                <button class="mens-view-more-btn">
+                    View More
+
+                    </a>
+            </div>
+
+        </div>
+
+    </section>
+    <!--What new-->
+    <div class="first-collection">
+
+        <img src="assets/image/banner/first_access_Collection_Web_2.webp">
+    </div>
+    <!--social Mention-->
+    <div class="social-mention">
+        <img src="assets/image/banner/socail samosa.webp" alt="Social Samosa">
+    </div>
+    <!--data sotify-->
+    <section class="press-mentions-section">
+
+        <div class="press-mentions">
+            <img src="assets/image/banner/Mentions_.webp" alt="Press Mentions">
+        </div>
+
+    </section>
+    <!--giva footer -->
+    <footer>
+
+        <!-- Top Banner -->
+        <section class="footer-top-banner">
+            <a href="#">Know More about GIVA</a>
+        </section>
+
+        <!-- Main Footer -->
+        <section class="main-footer">
+
+            <div class="footer-container">
+
+                <div class="main-footer-content">
+
+                    <!-- Quick Links -->
+                    <div class="footer-column">
+                        <h3>Quick links</h3>
+                        <ul>
+                            <li><a href="#">Customer Reviews</a></li>
+                            <li><a href="#">Our Blogs</a></li>
+                            <li><a href="#">Store Locator</a></li>
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">Join Us</a></li>
+                            <li><a href="#">GIVA Gift Cards</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Info -->
+                    <div class="footer-column">
+                        <h3>Info</h3>
+                        <ul>
+                            <li><a href="#">Shipping & Returns</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">International Shipping</a></li>
+                            <li><a href="#">FAQs & Support</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Contact -->
+                    <div class="footer-column">
+                        <h3>Contact us</h3>
+
+                        <p>BIS: HM/C - 6290031216</p>
+
+                        <p>
+                            For any suggestions, queries or complaints
+                            please contact us:
+                        </p>
+
+                        <p>
+                            <strong>Indiejewel Fashions Private Limited</strong>
+                        </p>
+
+                        <p>
+                            Third Floor, Magnum Vista,
+                            Raghuvanahalli, Bangalore 560062
+                        </p>
+
+                        <p><a href="#">Raise a ticket</a></p>
+
+                        <p>9228837724 (10 AM to 6:30 PM)</p>
+                    </div>
+
+                </div>
+
+                <!-- Subscribe -->
+                <div class="footer-subscription-area">
+
+                    <div class="subscribe-form">
+
+                        <p>Subscribe for exclusive offers and updates!</p>
+
+                        <div class="subscribe-input-wrapper">
+
+                            <input type="email" placeholder="Email">
+
+                            <button type="submit">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Social Media -->
+                    <div class="social-media">
+
+                        <a href="#">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Sub Footer -->
+        <section class="sub-footer">
+
+            <div class="footer-container">
+
+                <div class="sub-footer-top">
+
+                    <!-- App Download -->
+                    <div class="app-download">
+
+                        <h4>Download the GIVA App</h4>
+
+                        <p class="app-rating">
+                            (8M+ Downloads | 4.4 ★)
+                        </p>
+
+                        <div class="app-stores">
+
+                            <a href="#">
+                                <img src="assets/image/logo/Download_App.avif" alt="">
+                            </a>
+
+                        </div>
+
+                        <p class="app-cashback">
+                            Get 5% Cashback on every order!
+                        </p>
+
+                    </div>
+
+                    <!-- Channel Partners -->
+                    <div class="channel-partners">
+
+                        <h4>Channel Partners</h4>
+
+                        <div class="partner-logos">
+
+                            <img src="assets/image/logo/amazon.avif" alt="">
+                            <img src="assets/image/logo/ajio.webp" alt="">
+                            <img src="assets/image/logo/flipkart.avif" alt="">
+                            <img src="assets/image/logo/fnp.avif" alt="">
+                            <img src="assets/image/logo/trends.webp" alt="">
+                            <img src="assets/image/logo/shopperStop.webp" alt="">
+                            <img src="assets/image/logo/eternz.webp" alt="">
+                            <img src="assets/image/logo/nykaa.avif" alt="">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Payment Methods -->
+                <div class="payment-methods">
+
+                    <img src="assets/image/logo/American-Express-.png" alt="">
+                    <img src="assets/image/logo/applepay.png" alt="">
+                    <img src="assets/image/logo/-discover-png-logo-4.png" alt="">
+                    <img src="assets/image/logo/Paytm.webp" alt="">
+                    <img src="assets/image/logo/MasterCard_Logo.svg.png" alt="">
+                    <img src="assets/image/logo/RuPay.svg.png" alt="">
+                    <img src="assets/image/logo/visa-inc-vector-logo.png" alt="">
+
+                </div>
+
+                <!-- Copyright -->
+                <div class="copyright">
+                    <p>© 2025, GIVA Jewellery</p>
+                </div>
+
+                <!-- Popular Searches -->
+                <div class="popular-searches">
+
+                    <div class="search-category">
+                        <strong>Popular Searches</strong>
+                        <a href="#">Anklet</a> |
+                        <a href="#">Rings</a> |
+                        <a href="#">Mangalsutra</a> |
+                        <a href="#">Bracelets</a> |
+                        <a href="#">Pendants</a> |
+                        <a href="#">Necklaces</a> |
+                        <a href="#">Chains</a>|
+                        <a href="#">Mangalsutra Bracelets</a>|
+                        <a href="#">Anklet</a> |
+                        <a href="#">Rings</a> |
+                        <a href="#">Mangalsutra</a> |
+                        <a href="#">Bracelets</a> |
+                        <a href="#">Pendants</a> |
+                        <a href="#">Necklaces</a> |
+                        <a href="#">Chains</a>|
+                        <a href="#">Mangalsutra Bracelets</a>|
+                        <a href="#">Anklet</a> |
+                        <a href="#">Rings</a> |
+                        <a href="#">Mangalsutra</a> |
+                        <a href="#">Bracelets</a> |
+                        <a href="#">Pendants</a> |
+                        <a href="#">Necklaces</a> |
+                        <a href="#">Chains</a>|
+                        <a href="#">Mangalsutra Bracelets</a>|
+                        <a href="#">Anklet</a> |
+                        <a href="#">Rings</a> |
+                        <a href="#">Mangalsutra</a> |
+                        <a href="#">Bracelets</a> |
+                        <a href="#">Pendants</a> |
+                        <a href="#">Necklaces</a> |
+                        <a href="#">jewellry set</a>|
+                        <a href="#">Gemstone</a>|
+                    </div>
+
+                    <div class="search-category">
+                        <strong>Jewellery</strong>
+                        <a href="#">Gold Jewellery</a> |
+                        <a href="#">Lab Grown Diamond</a> |
+                        <a href="#">Silver Jewellery</a> |
+                        <a href="#">Rose Gold Jewellery</a>|
+                        <a href="#">Gold Jewellery</a> |
+                        <a href="#">Lab Grown Diamond</a> |
+                        <a href="#">Silver Jewellery</a> |
+                        <a href="#">Rose Gold Jewellery</a>
+                        <a href="#">Gold Jewellery</a> |
+                        <a href="#">Lab Grown Diamond</a> |
+                        <a href="#">Silver Jewellery</a> |
+                        <a href="#">Rose Gold Jewellery</a>|
+                    </div>
+
+                    <div class="search-category">
+                        <strong>Gold Jewellery</strong>
+                        <a href="#">Gold Rings</a> |
+                        <a href="#">Gold Earrings</a> |
+                        <a href="#">Gold Pendant</a> |
+                        <a href="#">Gold Bracelet</a>
+                        <a href="#">Gold Rings</a> |
+                        <a href="#">Gold Earrings</a> |
+                        <a href="#">Gold Pendant</a> |
+                        <a href="#">Gold Bracelet</a>|
+                        <a href="#">Gold Rings</a> |
+                        <a href="#">Gold Earrings</a> |
+                        <a href="#">Gold Pendant</a> |
+                        <a href="#">Gold Bracelet</a>|
+                        <a href="#">Gold Rings</a> |
+                        <a href="#">Gold Earrings</a> |
+                        <a href="#">Gold Pendant</a> |
+                        <a href="#">Gold Bracelet</a>
+                        <a href="#">Gold Rings</a> |
+                        <a href="#">Gold Earrings</a> |
+                        <a href="#">Gold Pendant</a> |
+                        <a href="#">Gold Bracelet</a>|
+                        <a href="#">Gold Rings</a> |
+                        <a href="#">Gold Earrings</a> |
+                        <a href="#">Gold Pendant</a> |
+                        <a href="#">Gold Bracelet</a>|
+                        <a href="#">Gold Rings</a> |
+                        <a href="#">Gold Earrings</a> |
+                        <a href="#">Gold Pendant</a> |
+                        <a href="#">Gold Bracelet</a>
+                        <a href="#">Gold Rings</a> |
+                        <a href="#">Gold Earrings</a> |
+                        <a href="#">Gold Pendant</a> |
+                        <a href="#">Gold Bracelet</a>|
+                        <a href="#">Gold Rings</a> |
+                        <a href="#">Gold Earrings</a> |
+                        <a href="#">Gold Pendant</a> |
+                        <a href="#">Gold Bracelet</a>|
+                    </div>
+
+                    <div class="search-category">
+                        <strong>Silver Jewellery</strong>
+                        <a href="#">Silver Anklets</a> |
+                        <a href="#">Silver Bracelet</a> |
+                        <a href="#">Silver Chain</a> |
+                        <a href="#">Silver Ring</a>|
+                        <a href="#">Silver Anklets</a> |
+                        <a href="#">Silver Bracelet</a> |
+                        <a href="#">Silver Chain</a> |
+                        <a href="#">Silver Ring</a>|
+                        <a href="#">Silver Anklets</a> |
+                        <a href="#">Silver Bracelet</a> |
+                        <a href="#">Silver Chain</a> |
+                        <a href="#">Silver Ring</a>|
+                        <a href="#">Silver Anklets</a> |
+                        <a href="#">Silver Bracelet</a> |
+                        <a href="#">Silver Chain</a> |
+                        <a href="#">Silver Ring</a>|
+                        <a href="#">Silver Anklets</a> |
+                        <a href="#">Silver Bracelet</a> |
+                        <a href="#">Silver Chain</a> |
+                        <a href="#">Silver Ring</a>|
+                        <a href="#">Silver Anklets</a> |
+                        <a href="#">Silver Bracelet</a> |
+                        <a href="#">Silver Chain</a> |
+                        <a href="#">Silver Ring</a>|
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!--BOOTSAP JS
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>-->
+    <!--JQ-->
+    <!--script src="https://code.jquery.com/jquery-3.7.1.min.js"></script-->
+    <script src="assets/js/script.js"></script>
+    <!--announcement-bar-->
+    <script>
+        const messages = document.querySelectorAll(".message");
+        let index = 0;
+
+        setInterval(() => {
+            messages[index].classList.remove("active");
+
+            index = (index + 1) % messages.length;
+
+            messages[index].classList.add("active");
+        }, 3000);
+    </script>
+    <!--Delivery Button-->
+    <script>
+        function togglePincode() {
+            const box = document.getElementById("pincodeBox");
+
+            if (box.style.display === "block") {
+                box.style.display = "none";
+            } else {
+                box.style.display = "block";
+            }
+        }
+
+        function closePincode() {
+            document.getElementById("pincodeBox").style.display = "none";
+        }
+    </script>
+    <!--hero banner
+   <script>
+let tabs = document.querySelectorAll(".tab");
+let contents = document.querySelectorAll(".tab-content");
+
+tabs.forEach(tab => {
+    tab.addEventListener("click", function () {
+
+        // remove active from tabs
+        tabs.forEach(t => t.classList.remove("active"));
+
+        // hide all content
+        contents.forEach(c => c.classList.remove("active"));
+
+        // activate clicked tab
+        this.classList.add("active");
+
+        let target = this.getAttribute("data-tab");
+        document.getElementById(target).classList.add("active");
+
+    });
+});
+   </script-->
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const slides = document.querySelectorAll(".slide");
+            let current = 0;
+
+            setInterval(() => {
+                slides[current].classList.remove("active");
+                current = (current + 1) % slides.length;
+                slides[current].classList.add("active");
+            }, 3000);
+
+        });
+    </script>
+
+    <!--Giva go-->
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const slider = document.querySelector(".category-slider");
+
+            // Duplicate items for seamless loop
+            slider.innerHTML += slider.innerHTML;
+
+            let speed = 0.5;
+            let animation;
+
+            function autoScroll() {
+                slider.scrollLeft += speed;
+
+                if (slider.scrollLeft >= slider.scrollWidth / 2) {
+                    slider.scrollLeft = 0;
+                }
+
+                animation = requestAnimationFrame(autoScroll);
+            }
+
+            autoScroll();
+
+            // Pause on hover
+            slider.addEventListener("mouseenter", () => {
+                cancelAnimationFrame(animation);
+            });
+
+            slider.addEventListener("mouseleave", () => {
+                autoScroll();
+            });
+
+        });
+    </script>
+
+    <!--navbar-->
+    <script>
+        const categories = document.querySelectorAll(".category");
+        const tabs = document.querySelectorAll(".tab-content");
+
+        categories.forEach(category => {
+            category.addEventListener("mouseenter", () => {
+
+                categories.forEach(item => item.classList.remove("active"));
+                tabs.forEach(tab => tab.classList.remove("active"));
+
+                category.classList.add("active");
+
+                const target = category.dataset.target;
+                document.getElementById(target).classList.add("active");
+            });
+        });
+    </script>
+    <!--new-launch-section-->
+    <script>
+        const slider = document.querySelector(".category-wrapper");
+
+        document.querySelector(".next").onclick = () => {
+            slider.scrollLeft += 300;
+        };
+
+        document.querySelector(".prev").onclick = () => {
+            slider.scrollLeft -= 300;
+        };
+    </script>
+    <!--latest collection-->
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const slider = document.querySelector(".latest-jewelry-wrapper");
+            const nextBtn = document.querySelector(".latest-next");
+            const prevBtn = document.querySelector(".latest-prev");
+
+            if (nextBtn && prevBtn && slider) {
+
+                nextBtn.addEventListener("click", function () {
+                    slider.scrollBy({
+                        left: 780,
+                        behavior: "smooth"
+                    });
+                });
+
+                prevBtn.addEventListener("click", function () {
+                    slider.scrollBy({
+                        left: -780,
+                        behavior: "smooth"
+                    });
+                });
+
+            }
+
+        });
+    </script>
+    <!--jewellery-toggle-->
+    <script>
+        const buttons = document.querySelectorAll(".toggle-btn");
+
+        buttons.forEach(btn => {
+            btn.addEventListener("click", () => {
+
+                buttons.forEach(item => {
+                    item.classList.remove("active");
+                });
+
+                btn.classList.add("active");
+
+            });
+        });
+    </script>
+
+<script>
+    // =============================
+// WISHLIST
+// =============================
+
+// =============================
+// WISHLIST
+// =============================
+
+document.querySelectorAll(".wishlist").forEach((heart) => {
+
+    // Page load hone par saved wishlist check karo
+    let wishlist = JSON.parse(localStorage.getItem("wishlist")) || [];
+
+    if (wishlist.some(item => item.id === heart.dataset.id)) {
+        heart.innerHTML = "❤️";
+        heart.style.color = "red";
+    }
+
+    heart.addEventListener("click", function () {
+
+        const card = this.closest(".product-card");
+
+        const product = {
+            id: this.dataset.id,
+            name: card.querySelector(".name").innerText,
+            price: card.querySelector(".price").childNodes[0].textContent.trim(),
+            oldPrice: card.querySelector(".old-price")?.innerText || "",
+            image: card.querySelector(".main-img").getAttribute("src")
+        };
+
+        let wishlist = JSON.parse(localStorage.getItem("wishlist")) || [];
+
+        const index = wishlist.findIndex(item => item.id === product.id);
+
+        if (index > -1) {
+
+            // Remove
+            wishlist.splice(index, 1);
+
+            this.innerHTML = "♡";
+            this.style.color = "";
+
+        } else {
+
+            // Add
+            wishlist.push(product);
+
+            this.innerHTML = "❤️";
+            this.style.color = "red";
+
+        }
+
+        localStorage.setItem("wishlist", JSON.stringify(wishlist));
+
+    });
+
+});
+</script>
+<!--Card -->
+<script>
+  document.querySelectorAll(".add-to-cart").forEach(button=>{
+
+    button.addEventListener("click",function(){
+
+        const card=this.closest(".product-card");
+
+        const product={
+
+            id:this.dataset.id,
+
+            name:card.querySelector(".name").innerText,
+
+            price:card.querySelector(".price").childNodes[0].textContent.trim(),
+
+            image:card.querySelector(".main-img").getAttribute("src"),
+
+            quantity:1
+
+        };
+
+        let cart=JSON.parse(localStorage.getItem("cart"))||[];
+
+        const exist=cart.find(item=>item.id===product.id);
+
+        if(exist){
+
+            exist.quantity++;
+
+        }else{
+
+            cart.push(product);
+
+        }
+
+        localStorage.setItem("cart",JSON.stringify(cart));
+
+        alert("Product Added Successfully");
+
+    });
+
+});
+</script>
+
+
+
+
+
+
+
+
+</body>
+
+</html>

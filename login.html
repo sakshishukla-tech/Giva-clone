@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GIVA Clone | Sakshi Shukla</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/login.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+
+<body>
+    <!--announcement-bar-->
+    <div class="announcement-bar">
+        <span class="message active">0% Making Charges on Gold Jewellery!</span>
+        <span class="message">Pan India Free Shipping!</span>
+        <span class="message">Get Free Gift on Men's Jewellery Above ₹3499</span>
+        <span class="message">Use Code DAD_GIFT Today</span>
+    </div>
+    <header class="giva-header">
+
+        <!-- Logo -->
+        <div class="logo">
+            <img src="assets/image/logo/giva logo.png" alt="GIVA">
+        </div>
+
+        <!-- Delivery Button -->
+        <div class="delivery-btn" onclick="togglePincode()">
+            📍 Where to Deliver?<br>
+            <small>Update Delivery Pincode</small>
+        </div>
+
+        <!-- Pincode Box -->
+        <div class="pincode-box" id="pincodeBox">
+            <span class="close-btn" onclick="closePincode()">×</span>
+            <label><b>Enter Pincode</b></label><br>
+            <input type="text" placeholder="Enter Delivery Pincode">
+        </div>
+
+        <!-- Search -->
+        <div class="search-bar">
+            <input type="text" placeholder="Search Jewellery">
+            <button>
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </div>
+
+        <!-- Icons -->
+        <div class="right-icons">
+            <a href="#" onclick="window.location.href='store-locator.html'">
+                <i class="fa-solid fa-store"></i> STORES
+            </a>
+            <a href="#"><i class="fa-solid fa-user"></i> ACCOUNT</a>
+           <a href="#" onclick="window.location.href='wishlist.html'">
+    <i class="fa-solid fa-heart"></i> WISHLIST
+</a>
+           <a href="#" onclick="window.location.href='cart.html'">
+    <i class="fa-solid fa-cart-shopping"></i> CART
+</a>
+        </div>
+
+    </header>
+
+    <!-- Navigation Menu -->
+
+    <nav class="menu">
+        <ul>
+
+            <!-- Shop by Category -->
+            <li class="dropdown">
+                <a href="#">Shop by Category ▼</a>
+
+                <div class="mega-menu">
+
+                    <div class="left-menu">
+                        <ul>
+                            <li class="category active" data-target="rings">Rings</li>
+                            <li class="category" data-target="necklaces">Necklaces & Pendants</li>
+                            <li class="category" data-target="bracelets">Bracelets</li>
+                            <li class="category" data-target="earrings">Earrings</li>
+                            <li class="category" data-target="anklets">Anklets</li>
+                            <li class="category" data-target="others">Other Categories</li>
+                        </ul>
+                    </div>
+
+                    <div class="right-content">
+
+                        <div class="tab-content active" id="rings">
+                            <div class="column">
+                                <h4>Shop by Price</h4>
+                                <a href="#">Under ₹1500</a>
+                                <a href="#">₹1500 - ₹3000</a>
+                                <a href="#">₹3000 - ₹5000</a>
+                                <a href="#">Above ₹5000</a>
+                            </div>
+
+                            <div class="column">
+                                <h4>Shop by Metal</h4>
+                                <a href="#">925 Silver Rings</a>
+                                <a href="#">Gold Rings</a>
+                                <a href="#">Rose Gold Rings</a>
+                            </div>
+
+                            <div class="column">
+                                <h4>Shop by Colour</h4>
+                                <a href="#">Silver</a>
+                                <a href="#">Gold</a>
+                                <a href="#">Rose Gold</a>
+                            </div>
+                        </div>
+
+                        <div class="tab-content" id="necklaces">
+                            <div class="column">
+                                <h4>Necklaces</h4>
+                                <a href="#">Chains</a>
+                                <a href="#">Pendants</a>
+                                <a href="#">Layered Necklaces</a>
+                                <a href="#">Name Necklaces</a>
+                            </div>
+                        </div>
+
+                        <div class="tab-content" id="bracelets">
+                            <div class="column">
+                                <h4>Bracelets</h4>
+                                <a href="#">Charm Bracelets</a>
+                                <a href="#">Tennis Bracelets</a>
+                                <a href="#">Cuffs</a>
+                                <a href="#">Evil Eye Bracelets</a>
+                            </div>
+                        </div>
+
+                        <div class="tab-content" id="earrings">
+                            <div class="column">
+                                <h4>Earrings</h4>
+                                <a href="#">Stud Earrings</a>
+                                <a href="#">Hoops</a>
+                                <a href="#">Drop Earrings</a>
+                                <a href="#">Jhumkas</a>
+                            </div>
+                        </div>
+
+                        <div class="tab-content" id="anklets">
+                            <div class="column">
+                                <h4>Anklets</h4>
+                                <a href="#">Silver Anklets</a>
+                                <a href="#">Charm Anklets</a>
+                                <a href="#">Adjustable Anklets</a>
+                            </div>
+                        </div>
+
+                        <div class="tab-content" id="others">
+                            <div class="column">
+                                <h4>Other Categories</h4>
+                                <a href="#">Mangalsutra</a>
+                                <a href="#">Nose Pins</a>
+                                <a href="#">Brooches</a>
+                                <a href="#">Toe Rings</a>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </li>
+
+            <!-- Gold with Lab Diamonds -->
+            <li>
+                <a href="#">Gold with Lab Diamonds</a>
+            </li>
+
+            <!-- Gift Card -->
+            <li>
+                <a href="#">GIVA Gift Card</a>
+            </li>
+
+            <!-- Gift Store -->
+            <li class="dropdown">
+                <a href="#">Gift Store ▼</a>
+
+                <ul class="submenu">
+                    <li><a href="#">Shop by Occasion</a></li>
+                    <li><a href="#">Shop by Theme</a></li>
+                    <li><a href="#">Shop by Recipient</a></li>
+                    <li><a href="#">Shop by Price</a></li>
+                </ul>
+            </li>
+
+            <!-- Exclusive Collections -->
+            <li class="dropdown">
+                <a href="#">Exclusive Collections ▼</a>
+
+                <ul class="submenu">
+                    <li><a href="#">Glow In Motion</a></li>
+                    <li><a href="#">Shakti Collection</a></li>
+                    <li><a href="#">Gemstone Collection</a></li>
+                    <li><a href="#">Piercing Collection</a></li>
+                    <li><a href="#">Diva Collection</a></li>
+                    <li><a href="#">Cherry Pop Collection</a></li>
+                    <li><a href="#">Sky High Collection</a></li>
+                    <li><a href="#">Stackable Collection</a></li>
+                    <li><a href="#">Just Arrived</a></li>
+                </ul>
+            </li>
+
+            <!-- More at GIVA -->
+            <li class="dropdown">
+                <a href="#">More at GIVA ▼</a>
+
+                <ul class="submenu">
+                    <li><a href="#">Media Mentions</a></li>
+                    <li><a href="#">Corporate Gifting</a></li>
+                    <li><a href="#">Jewellery Care</a></li>
+                    <li><a href="#">GIVA Blogs</a></li>
+                    <li><a href="#">Support & FAQs</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </li>
+
+        </ul>
+    </nav>
+<!-- ===========================
+        LOGIN SECTION
+=========================== -->
+
+<section class="login-section">
+
+    <div class="login-wrapper">
+
+        <h1>Enter Mobile Number</h1>
+
+        <p class="login-text">
+            We will send you an OTP to verify your
+            <br>
+            number
+        </p>
+
+        <!-- Phone Input -->
+        <div class="phone-input">
+
+            <div class="country-code">
+
+                <img src="assets/image/logo/india-flag.png" alt="India Flag">
+
+                <i class="fa-solid fa-chevron-down"></i>
+
+            </div>
+
+            <input
+                type="tel"
+                id="mobile"
+                placeholder="Phone number"
+                maxlength="10">
+
+        </div>
+
+        <!-- OTP Button -->
+
+        <button class="otp-btn">
+
+            <span>Request OTP</span>
+
+            <i class="fa-solid fa-arrow-right-long"></i>
+
+        </button>
+
+        <!-- Help -->
+
+        <a href="#" class="help-link">
+            Having trouble logging in.
+        </a>
+
+        <!-- Terms -->
+
+        <p class="terms">
+
+            I accept that I have read &amp; understood
+
+            <br>
+
+            <a href="#">Privacy Policy</a>
+
+            and
+
+            <a href="#">T&amp;Cs.</a>
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ===========================
+     FOOTER
+=========================== -->
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- ===========================
+             Footer Top
+        =========================== -->
+
+        <div class="footer-top">
+
+            <!-- Quick Links -->
+
+            <div class="footer-column">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+
+                    <li><a href="#">Customer Reviews</a></li>
+                    <li><a href="#">Our Blogs</a></li>
+                    <li><a href="#">Store Locator</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Join Us</a></li>
+                    <li><a href="#">GIVA Gift Cards</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Info -->
+
+            <div class="footer-column">
+
+                <h3>Info</h3>
+
+                <ul>
+
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">International Shipping</a></li>
+                    <li><a href="#">FAQs & Support</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Site Map</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Contact -->
+
+            <div class="footer-column contact-column">
+
+                <h3>Contact us</h3>
+
+                <p><strong>BIS :</strong> HM/C - 6290031216</p>
+
+                <p>
+                    For any suggestions, queries or complaints
+                    please contact us:
+                </p>
+
+                <p>
+                    Indiejewel Fashions Private Limited
+                </p>
+
+                <p>
+                    Third Floor, Magnum Vista,
+                    Raghuvanahalli,
+                    Bangalore 560062
+                </p>
+
+                <ul class="contact-links">
+
+                    <li>
+                        <a href="#">
+                            Raise a ticket
+                        </a>
+                    </li>
+
+                    <li>
+                        +91 9228837724
+                        (10 AM to 6:30 PM)
+                    </li>
+
+                    <li>
+                        <a href="#">
+                            Chat with us
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <!-- ===========================
+             Footer Middle
+        =========================== -->
+
+        <div class="footer-middle">
+
+            <!-- Newsletter -->
+
+            <div class="newsletter">
+
+                <h2>
+                    Subscribe for exclusive offers and updates!
+                </h2>
+
+                <form>
+
+                    <input
+                        type="email"
+                        placeholder="Email"
+                        required
+                    >
+
+                    <button type="submit">
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </form>
+
+            </div>
+
+            <!-- Social -->
+
+            <div class="social-media">
+
+                <a href="#">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+
+            </div>
+
+        </div>
+                <!-- ===========================
+             Footer Bottom
+        =========================== -->
+
+        <div class="footer-bottom">
+
+            <!-- Download App -->
+
+            <div class="download-app">
+
+                <div class="app-card">
+
+                    <h3>Download the GIVA App</h3>
+
+                    <p>(8M+ Downloads | 4.4 ⭐)</p>
+
+                    <div class="store-buttons">
+
+                        <a href="#">
+                            <img src="assets/image/logo/Download_App.avif" alt="">
+                        </a>
+
+                       
+
+                    </div>
+
+                    <p class="cashback">
+                        Get <span>5% cashback</span> on every order!
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Right Side -->
+
+            <div class="footer-right">
+
+                <!-- Channel Partners -->
+
+                <div class="channel-partners">
+
+                    <h2>Channel Partners</h2>
+
+                    <div class="partner-grid">
+
+                        <img src="assets/image/logo/amazon.avif" alt="">
+                        <img src="assets/image/logo/ajio.webp" alt="">
+                        <img src="assets/image/logo/flipkart.avif" alt="">
+                        <img src="assets/image/logo/fnp.avif" alt="">
+                        <img src="assets/image/logo/trends.webp" alt="">
+                        <img src="assets/image/logo/shopperStop.webp" alt="">
+                        <img src="assets/image/logo/eternz.webp" alt="">
+                        <img src="assets/image/logo/nykaa.avif" alt="">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ===========================
+             Payment Icons
+        =========================== -->
+
+        <div class="payment-methods">
+
+            
+                <img src="assets/image/logo/American-Express-.png" alt="">
+                <img src="assets/image/logo/applepay.png" alt="">
+                <img src="assets/image/logo/-discover-png-logo-4.png" alt="">
+                <img src="assets/image/logo/Paytm.webp" alt="">
+                <img src="assets/image/logo/MasterCard_Logo.svg.png" alt="">
+                <img src="assets/image/logo/RuPay.svg.png" alt="">
+                <img src="assets/image/logo/visa-inc-vector-logo.png" alt="">
+
+        </div>
+
+        <!-- Copyright -->
+
+        <div class="copyright">
+
+        <p>© 2025, GIVA Jewellery</p>
+
+        </div>
+
+    </div>
+    <!-- ===========================
+     SEO FOOTER
+=========================== -->
+
+<section class="seo-footer">
+
+    <div class="seo-container">
+
+        <h2>Popular Searches</h2>
+
+        <!-- Jewellery -->
+
+        <div class="seo-block">
+
+            <h3>Jewellery</h3>
+
+            <p>
+                Anklet |
+                Rings |
+                Earrings |
+                Mangalsutra |
+                Mangalsutra Bracelet |
+                Bangles |
+                Bracelets |
+                Pendants |
+                Necklaces |
+                Chains |
+                Nose Pin |
+                Nose Ring |
+                Toe Rings |
+                Everyday Jewellery |
+                Jewellery Set |
+                Spiritual Jewellery |
+                Gemstone
+            </p>
+
+        </div>
+
+        <!-- Gold Jewellery -->
+
+        <div class="seo-block">
+
+            <h3>Gold Jewellery</h3>
+
+            <p>
+                Gold Jewellery |
+                Lab Grown Diamond |
+                Silver Jewellery |
+                Rose Gold Jewellery |
+                Gold Plated Jewellery |
+                Gold Rings |
+                Gold Earrings |
+                Gold Pendant |
+                Gold Mangalsutra |
+                Gold Nose Pin |
+                Gold Bracelet |
+                Gold Necklace |
+                9k Gold |
+                14K Gold |
+                18K Gold |
+                Gold Jewellery under 10000 |
+                Gold Jewellery under 20000 |
+                Premium Jewellery |
+                Luxury Jewellery
+            </p>
+
+        </div>
+
+        <!-- Silver Jewellery -->
+
+        <div class="seo-block">
+
+            <h3>Silver Jewellery</h3>
+
+            <p>
+                925 Sterling Silver |
+                Silver Anklets |
+                Silver Coin |
+                Silver Bracelet |
+                Silver Chain |
+                Silver Pendant |
+                Silver Ring |
+                Silver Earrings |
+                Silver Jewellery for Men |
+                Kids Silver Jewellery |
+                Silver Nose Pin |
+                Personalised Jewellery |
+                Silver Jewellery Under 5000 |
+                Silver Jewellery Under 2000
+            </p>
+
+        </div>
+
+        <!-- Gifts For Men -->
+
+        <div class="seo-block">
+
+            <h3>Gifts For Men</h3>
+
+            <p>
+                Ring For Men |
+                Earrings For Men |
+                Bracelet For Men |
+                Chain For Men
+            </p>
+
+        </div>
+
+        <!-- Gifts For Women -->
+
+        <div class="seo-block">
+
+            <h3>Gifts For Women</h3>
+
+            <p>
+                Rings For Women |
+                Silver Ring For Women |
+                Gold Ring For Women |
+                Rose Gold Ring |
+                Earrings For Women |
+                Bracelet For Women |
+                Bangles For Women |
+                Pendants For Women |
+                Necklace For Women |
+                Toe Ring
+            </p>
+
+        </div>
+
+        <!-- Kids -->
+
+        <div class="seo-block">
+
+            <h3>Gift for Kids</h3>
+
+            <p>
+                Kids Jewellery |
+                Kids Earrings |
+                Kids Bracelet
+            </p>
+
+        </div>
+
+        <!-- Gift Ideas -->
+
+        <div class="seo-block">
+
+            <h3>Gift Ideas</h3>
+
+            <p>
+                Pooja Essentials |
+                Silver Coins |
+                Perfume |
+                Candles |
+                Proposal Box |
+                Personalised Box |
+                Gift under 1000
+            </p>
+
+        </div>
+
+        <!-- Occasion -->
+
+        <div class="seo-block">
+
+            <h3>Jewellery by Occasion</h3>
+
+            <p>
+                Engagement |
+                Birthday |
+                Wedding |
+                Anniversary |
+                Baby Shower |
+                Baby Naming |
+                Griha Pravesh
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!--Script-->
+    <script src="assets/js/login.js"></script>
+</body>
+
+</html>

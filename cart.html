@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shopping Cart | GIVA</title>
+
+    <link rel="stylesheet" href="assets/css/cart.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+    <!--announcement-bar-->
+    <div class="announcement-bar">
+        <span class="message active">0% Making Charges on Gold Jewellery!</span>
+        <span class="message">Pan India Free Shipping!</span>
+        <span class="message">Get Free Gift on Men's Jewellery Above ₹3499</span>
+        <span class="message">Use Code DAD_GIFT Today</span>
+    </div>
+    <header class="giva-header">
+
+        <!-- Logo -->
+        <div class="logo">
+            <img src="assets/image/logo/giva logo.png" alt="GIVA">
+        </div>
+
+        <!-- Delivery Button -->
+        <div class="delivery-btn" onclick="togglePincode()">
+            📍 Where to Deliver?<br>
+            <small>Update Delivery Pincode</small>
+        </div>
+
+        <!-- Pincode Box -->
+        <div class="pincode-box" id="pincodeBox">
+            <span class="close-btn" onclick="closePincode()">×</span>
+            <label><b>Enter Pincode</b></label><br>
+            <input type="text" placeholder="Enter Delivery Pincode">
+        </div>
+
+        <!-- Search -->
+        <div class="search-bar">
+            <input type="text" placeholder="Search Jewellery">
+            <button>
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </div>
+
+        <!-- Icons -->
+        <div class="right-icons">
+          
+           <a href="#" onclick="window.location.href='store-locator.html'">
+    <i class="fa-solid fa-store"></i> STORES
+</a>
+            <a href="#" onclick="window.location.href='login.html'">
+    <i class="fa-solid fa-user"></i> ACCOUNT
+</a>
+            <a href="#" onclick="window.location.href='wishlist.html'">
+    <i class="fa-solid fa-heart"></i> WISHLIST
+</a>
+            <a href="#"><i class="fa-solid fa-cart-shopping"></i> CART</a>
+        </div>
+
+    </header>
+
+    <!-- Navigation Menu -->
+
+    <nav class="menu">
+        <ul>
+
+            <!-- Shop by Category -->
+            <li class="dropdown">
+                <a href="#">Shop by Category ▼</a>
+
+                <div class="mega-menu">
+
+                    <div class="left-menu">
+                        <ul>
+                            <li class="category active" data-target="rings">Rings</li>
+                            <li class="category" data-target="necklaces">Necklaces & Pendants</li>
+                            <li class="category" data-target="bracelets">Bracelets</li>
+                            <li class="category" data-target="earrings">Earrings</li>
+                            <li class="category" data-target="anklets">Anklets</li>
+                            <li class="category" data-target="others">Other Categories</li>
+                        </ul>
+                    </div>
+
+                    <div class="right-content">
+
+                        <div class="tab-content active" id="rings">
+                            <div class="column">
+                                <h4>Shop by Price</h4>
+                                <a href="#">Under ₹1500</a>
+                                <a href="#">₹1500 - ₹3000</a>
+                                <a href="#">₹3000 - ₹5000</a>
+                                <a href="#">Above ₹5000</a>
+                            </div>
+
+                            <div class="column">
+                                <h4>Shop by Metal</h4>
+                                <a href="#">925 Silver Rings</a>
+                                <a href="#">Gold Rings</a>
+                                <a href="#">Rose Gold Rings</a>
+                            </div>
+
+                            <div class="column">
+                                <h4>Shop by Colour</h4>
+                                <a href="#">Silver</a>
+                                <a href="#">Gold</a>
+                                <a href="#">Rose Gold</a>
+                            </div>
+                        </div>
+
+                        <div class="tab-content" id="necklaces">
+                            <div class="column">
+                                <h4>Necklaces</h4>
+                                <a href="#">Chains</a>
+                                <a href="#">Pendants</a>
+                                <a href="#">Layered Necklaces</a>
+                                <a href="#">Name Necklaces</a>
+                            </div>
+                        </div>
+
+                        <div class="tab-content" id="bracelets">
+                            <div class="column">
+                                <h4>Bracelets</h4>
+                                <a href="#">Charm Bracelets</a>
+                                <a href="#">Tennis Bracelets</a>
+                                <a href="#">Cuffs</a>
+                                <a href="#">Evil Eye Bracelets</a>
+                            </div>
+                        </div>
+
+                        <div class="tab-content" id="earrings">
+                            <div class="column">
+                                <h4>Earrings</h4>
+                                <a href="#">Stud Earrings</a>
+                                <a href="#">Hoops</a>
+                                <a href="#">Drop Earrings</a>
+                                <a href="#">Jhumkas</a>
+                            </div>
+                        </div>
+
+                        <div class="tab-content" id="anklets">
+                            <div class="column">
+                                <h4>Anklets</h4>
+                                <a href="#">Silver Anklets</a>
+                                <a href="#">Charm Anklets</a>
+                                <a href="#">Adjustable Anklets</a>
+                            </div>
+                        </div>
+
+                        <div class="tab-content" id="others">
+                            <div class="column">
+                                <h4>Other Categories</h4>
+                                <a href="#">Mangalsutra</a>
+                                <a href="#">Nose Pins</a>
+                                <a href="#">Brooches</a>
+                                <a href="#">Toe Rings</a>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </li>
+
+            <!-- Gold with Lab Diamonds -->
+            <li>
+                <a href="#">Gold with Lab Diamonds</a>
+            </li>
+
+            <!-- Gift Card -->
+            <li>
+                <a href="#">GIVA Gift Card</a>
+            </li>
+
+            <!-- Gift Store -->
+            <li class="dropdown">
+                <a href="#">Gift Store ▼</a>
+
+                <ul class="submenu">
+                    <li><a href="#">Shop by Occasion</a></li>
+                    <li><a href="#">Shop by Theme</a></li>
+                    <li><a href="#">Shop by Recipient</a></li>
+                    <li><a href="#">Shop by Price</a></li>
+                </ul>
+            </li>
+
+            <!-- Exclusive Collections -->
+            <li class="dropdown">
+                <a href="#">Exclusive Collections ▼</a>
+
+                <ul class="submenu">
+                    <li><a href="#">Glow In Motion</a></li>
+                    <li><a href="#">Shakti Collection</a></li>
+                    <li><a href="#">Gemstone Collection</a></li>
+                    <li><a href="#">Piercing Collection</a></li>
+                    <li><a href="#">Diva Collection</a></li>
+                    <li><a href="#">Cherry Pop Collection</a></li>
+                    <li><a href="#">Sky High Collection</a></li>
+                    <li><a href="#">Stackable Collection</a></li>
+                    <li><a href="#">Just Arrived</a></li>
+                </ul>
+            </li>
+
+            <!-- More at GIVA -->
+            <li class="dropdown">
+                <a href="#">More at GIVA ▼</a>
+
+                <ul class="submenu">
+                    <li><a href="#">Media Mentions</a></li>
+                    <li><a href="#">Corporate Gifting</a></li>
+                    <li><a href="#">Jewellery Care</a></li>
+                    <li><a href="#">GIVA Blogs</a></li>
+                    <li><a href="#">Support & FAQs</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </li>
+
+        </ul>
+    </nav>
+  <section class="cart-section">
+
+    <!-- Empty Cart -->
+    <div class="cart-card" id="emptyCart">
+
+        <img src="assets/image/logo/emptyCart.gif" alt="Empty Cart">
+
+        <h2>Why So Empty?</h2>
+
+        <p>Don't worry your perfect sparkle is just a click away.</p>
+
+        <a href="gold-jewellery.html" class="explore-btn">
+            Explore Now
+        </a>
+
+    </div>
+
+    <!-- Products will come here -->
+    <div id="cartItems"></div>
+
+</section>
+
+
+    <!-- ===========================
+    FREQUENTLY BOUGHT TOGETHER
+=========================== -->
+
+    <section class="frequently-section">
+
+        <div class="cart-container">
+
+            <div class="section-heading">
+
+                <h2>Frequently Bought Together</h2>
+
+                <div class="slider-btns">
+
+                    <button class="arrow-btn">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+
+                    <button class="arrow-btn">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="products">
+
+                <!-- Product -->
+
+                <div class="product-card">
+
+                    <div class="product-img">
+
+                        <img src="assets/image/bracelet/coin.webp" alt="Product">
+
+                        <button class="wishlist-btn">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <div class="rating">
+                            ★ 4.8
+                        </div>
+
+                        <h3>Silver Swastik Coin (5g)</h3>
+
+                        <div class="price-box">
+
+                            <span class="price">
+                                ₹1,699</span>
+
+                            <span class="old-price">
+                                ₹3,699</span>
+
+                        </div>
+
+                        <button class="cart-btn">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </div>
+                <!--card2-->
+                <div class="product-card">
+
+                    <div class="product-img">
+
+                        <img src="assets/image/bracelet/Coin (10g).webp" alt="Product">
+
+                        <button class="wishlist-btn">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <div class="rating">
+                            ★ 4.8
+                        </div>
+
+                        <h3>Silver Sacred Coin (10g)</h3>
+
+                        <div class="price-box">
+
+                            <span class="price">
+                                ₹3,299</span>
+
+                            <span class="old-price">₹7,999</span>
+
+                        </div>
+
+                        <button class="cart-btn">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!--card3-->
+                <div class="product-card">
+
+                    <div class="product-img">
+
+                        <img src="assets/image/bracelet/Red Bauble.webp" alt="Product">
+
+                        <button class="wishlist-btn">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <div class="rating">
+                            ★ 4.8
+                        </div>
+
+                        <h3>Red Bauble Gift Box for Pendant/Earrings (box only)</h3>
+
+                        <div class="price-box">
+
+                            <span class="price">
+                                ₹349</span>
+
+                            <span class="old-price">
+
+                                ₹699</span>
+
+                        </div>
+
+                        <button class="cart-btn">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </div>
+                <!--card4-->
+                <div class="product-card">
+
+                    <div class="product-img">
+
+                        <img src="assets/image/bracelet/Green Bauble.webp" alt="Product">
+
+                        <button class="wishlist-btn">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <div class="rating">
+                            ★ 4.8
+                        </div>
+
+                        <h3>Green Bauble Gift Box for Pendant/Earrings (box only)</h3>
+
+                        <div class="price-box">
+
+                            <span class="price">
+
+                                ₹349</span>
+
+                            <span class="old-price">
+                                ₹699</span>
+
+                        </div>
+
+                        <button class="cart-btn">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--script-->
+    <script src="assets/js/card.js"></script>
+</body>
+
+</html>
